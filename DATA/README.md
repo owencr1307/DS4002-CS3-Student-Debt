@@ -41,15 +41,3 @@ The cleaned dataset is saved as `portfolio_clean.csv`.
 | `ffel_avg_balance_thousands` | FFEL debt divided by FFEL recipients | Numeric (Float) | Thousands of US dollars per recipient |
 | `perkins_avg_balance_thousands` | Perkins debt divided by Perkins recipients | Numeric (Float) | Thousands of US dollars per recipient |
 | `total_avg_balance_thousands` | Total debt divided by total recipients | Numeric (Float) | Thousands of US dollars per recipient |
-
-## Explanatory Plots
-
-
-### Federal Student Debt by Loan Category
-
-![Federal Student Debt by Loan Category](../OUTPUT/Federal%20Student%20Debt%20By%20Loan%20Category.png)
-
-### Average Outstanding Balance per Recipient
-
-![Average Outstanding Balance per Recipient](../OUTPUT/Average%20Outstanding%20Balance%20per%20Recipient.png)
-
