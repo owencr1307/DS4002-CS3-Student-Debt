@@ -1,5 +1,5 @@
 # DS4002-CS3-Student-Debt
-#Understanding the Growth of U.S. Federal Student Loan Debt
+# Understanding the Growth of U.S. Federal Student Loan Debt
 
 ## Overview
 
