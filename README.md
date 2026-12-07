@@ -69,9 +69,7 @@ according to the assignment rubric.
 
 ## Expected Deliverable
 
-Students will produce a short analytical report supported by
-data visualizations, quantitative evidence, and reproducible
-Python code. Refer to the rubric for specific requirements.
+Students will reproduce the provided analysis using Google Colab and submit a PDF containing the three generated visualizations, short answers to the interpretation questions, and references. No original Python code or additional data collection is required. Refer to the rubric for specific requirements.
 
 ## Data Source
 
